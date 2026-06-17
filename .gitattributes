@@ -1,0 +1,13 @@
+﻿# Normalize text files
+* text=auto
+
+# Treat common media assets as binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.webp binary
+*.mp3 binary
+*.wav binary
+*.mp4 binary
+*.docx binary
